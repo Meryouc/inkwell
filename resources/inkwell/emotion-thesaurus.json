@@ -1,0 +1,116 @@
+{
+  "$schema": "./emotion-thesaurus.schema.json",
+  "license": "CC0 / common-knowledge body-language craft. Cues here are widely-attested across multiple sources (psychology references, acting manuals, writing forums). For a comprehensive 75-emotion reference, see Ackerman & Puglisi, *The Emotion Thesaurus* (writershelpingwriters.net) — Inkwell does not ship that work; this is a starter seed users and contributors extend.",
+  "version": "0.1",
+  "emotions": [
+    {
+      "id": "anger",
+      "label": "Anger",
+      "physical": ["clenched jaw", "narrowed eyes", "flaring nostrils", "tight fists", "rigid posture", "stepping into another's space"],
+      "internal": ["heat rising in the chest", "pulse pounding in the ears", "shallow rapid breaths"],
+      "thought": ["replaying the offence", "rehearsing what to say", "wanting to break something"],
+      "suppression": ["forced calm voice", "tight smile", "leaving the room"],
+      "escalates_to": ["rage", "contempt"]
+    },
+    {
+      "id": "fear",
+      "label": "Fear",
+      "physical": ["wide eyes", "frozen posture", "raised shoulders", "pale skin", "trembling hands"],
+      "internal": ["cold sweat", "weak knees", "stomach drop", "dry mouth"],
+      "thought": ["scanning for exits", "imagining the worst outcome", "wanting to be elsewhere"],
+      "suppression": ["false bravado", "joking", "controlled breathing"],
+      "escalates_to": ["terror", "panic"]
+    },
+    {
+      "id": "sadness",
+      "label": "Sadness",
+      "physical": ["downturned mouth", "slumped shoulders", "slower movements", "wet eyes", "quieter voice"],
+      "internal": ["heaviness in the chest", "tightness in the throat", "fatigue"],
+      "thought": ["replaying what was lost", "withdrawing inward", "loss of interest in surroundings"],
+      "suppression": ["forced smile", "changing the subject", "swallowing repeatedly"],
+      "escalates_to": ["grief", "despair"]
+    },
+    {
+      "id": "joy",
+      "label": "Joy",
+      "physical": ["smile reaching the eyes", "open posture", "quick light movements", "raised voice"],
+      "internal": ["warmth in the chest", "lightness in the limbs", "energy"],
+      "thought": ["wanting to share", "noticing small beauties", "patience for inconveniences"],
+      "suppression": ["pressing the lips together", "looking down"],
+      "escalates_to": ["elation"]
+    },
+    {
+      "id": "disgust",
+      "label": "Disgust",
+      "physical": ["wrinkled nose", "curled upper lip", "head turning away", "leaning back"],
+      "internal": ["nausea", "tightening throat"],
+      "thought": ["wanting to escape the source", "judging the source as unclean or wrong"],
+      "suppression": ["polite nod", "controlled facial expression"],
+      "escalates_to": ["revulsion", "contempt"]
+    },
+    {
+      "id": "surprise",
+      "label": "Surprise",
+      "physical": ["raised eyebrows", "open mouth", "sudden stillness", "sharp intake of breath"],
+      "internal": ["adrenaline spike", "thoughts briefly suspended"],
+      "thought": ["trying to make sense of what just happened", "double-checking"],
+      "suppression": ["quick recovery", "neutral expression"],
+      "escalates_to": ["shock", "amazement", "fear", "delight"]
+    },
+    {
+      "id": "shame",
+      "label": "Shame",
+      "physical": ["lowered head", "hot cheeks", "shoulders curling inward", "avoiding eye contact"],
+      "internal": ["sinking feeling in the stomach", "wanting to disappear", "skin prickling"],
+      "thought": ["self-criticism", "imagining how one is being judged", "wishing to undo what happened"],
+      "suppression": ["fake nonchalance", "changing the subject", "blaming others"],
+      "escalates_to": ["humiliation"]
+    },
+    {
+      "id": "love",
+      "label": "Love",
+      "physical": ["softer eyes", "leaning closer", "matching the other's posture", "lingering touch"],
+      "internal": ["warmth in the chest", "heart quickening", "loss of awareness of surroundings"],
+      "thought": ["noticing small things about the other", "wanting to protect or please them"],
+      "suppression": ["polite distance", "looking away", "downplaying the connection"],
+      "escalates_to": ["adoration", "devotion"]
+    },
+    {
+      "id": "longing",
+      "label": "Longing",
+      "physical": ["distant gaze", "stillness", "a small involuntary sigh"],
+      "internal": ["an ache below the ribs", "throat tightening"],
+      "thought": ["returning to a memory or a hope", "imagining the absent thing as present"],
+      "suppression": ["abrupt change of activity", "self-deprecating dismissal"],
+      "escalates_to": ["grief", "obsession"]
+    },
+    {
+      "id": "guilt",
+      "label": "Guilt",
+      "physical": ["averted gaze", "hands fidgeting", "stiff posture"],
+      "internal": ["weight in the stomach", "sleeplessness", "loss of appetite"],
+      "thought": ["replaying the harmful moment", "rehearsing apologies", "imagining the other's perspective"],
+      "suppression": ["overcompensation through kindness", "denial", "deflecting blame"],
+      "escalates_to": ["remorse", "shame"]
+    },
+    {
+      "id": "relief",
+      "label": "Relief",
+      "physical": ["long exhale", "shoulders dropping", "a hand pressed to the chest", "leaning against something"],
+      "internal": ["tension draining from muscles", "warm wave through the limbs", "sudden tiredness"],
+      "thought": ["replaying the danger that has passed", "gratitude"],
+      "suppression": ["staying composed in public", "quick subject change"],
+      "escalates_to": ["joy", "exhaustion"]
+    },
+    {
+      "id": "determination",
+      "label": "Determination",
+      "physical": ["set jaw", "steady gaze", "squared shoulders", "deliberate slow movements"],
+      "internal": ["focused energy", "narrowed attention"],
+      "thought": ["mentally rehearsing the path forward", "ignoring distractions"],
+      "suppression": ["casual demeanour", "joking deflection"],
+      "escalates_to": ["resolve", "stubbornness"]
+    }
+  ],
+  "_note_for_contributors": "Each emotion uses five fields: physical (observable to others), internal (felt by the POV character), thought (mental responses), suppression (cues of trying to hide it), and escalates_to (intensity arc). Add new emotions following this shape. Cues should come from common-knowledge body-language craft, not copied from any single proprietary source."
+}

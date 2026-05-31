@@ -1,0 +1,12 @@
+{
+	"name": "Inkwell",
+	"short_name": "Inkwell",
+	"description": "A writing environment for novelists — read-only PWA preview.",
+	"start_url": "./",
+	"display": "standalone",
+	"background_color": "#FBF8F1",
+	"theme_color": "#FBF8F1",
+	"icons": [
+		{ "src": "./inkwell-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+	]
+}

@@ -1,0 +1,266 @@
+{
+  "name": "inkwell",
+  "displayName": "Inkwell",
+  "description": "AI-native writing environment for fiction authors. Manuscript tree, codex, opinionated editorial passes.",
+  "version": "0.1.0",
+  "publisher": "inkwell",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "keywords": ["writing", "fiction", "novel", "author", "ai", "manuscript", "scrivener"],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "inkwell",
+          "title": "Inkwell",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "inkwell": [
+        {
+          "id": "inkwell.manuscript",
+          "name": "Manuscript",
+          "icon": "media/icon.svg",
+          "contextualTitle": "Manuscript"
+        },
+        {
+          "id": "inkwell.codex",
+          "name": "Codex",
+          "icon": "media/icon.svg",
+          "contextualTitle": "Story bible"
+        },
+        {
+          "id": "inkwell.outline",
+          "name": "Outline & Notes",
+          "icon": "media/icon.svg",
+          "contextualTitle": "Outline"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "inkwell.editorial.developmental",
+        "title": "Inkwell: Developmental pass (selection or file)",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.editorial.line",
+        "title": "Inkwell: Line edit pass (selection or file)",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.editorial.copy",
+        "title": "Inkwell: Copy edit pass (selection or file)",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.rewrite.tighten",
+        "title": "Inkwell: Tighten selection",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.rewrite.expand",
+        "title": "Inkwell: Expand selection",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.rewrite.continue",
+        "title": "Inkwell: Continue from cursor",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.rewrite.dialogueBeat",
+        "title": "Inkwell: Add dialogue beat",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.metrics.current",
+        "title": "Inkwell: Show metrics for current file",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.scaffold.project",
+        "title": "Inkwell: Scaffold writing project here",
+        "category": "Inkwell"
+      },
+      {
+        "command": "inkwell.refresh",
+        "title": "Inkwell: Refresh views",
+        "category": "Inkwell",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "inkwell.focusMode.toggle",
+        "title": "Inkwell: Toggle focus mode",
+        "category": "Inkwell"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "when": "editorHasSelection && resourceExtname == .md",
+          "command": "inkwell.editorial.developmental",
+          "group": "inkwell@1"
+        },
+        {
+          "when": "editorHasSelection && resourceExtname == .md",
+          "command": "inkwell.editorial.line",
+          "group": "inkwell@2"
+        },
+        {
+          "when": "editorHasSelection && resourceExtname == .md",
+          "command": "inkwell.editorial.copy",
+          "group": "inkwell@3"
+        },
+        {
+          "when": "editorHasSelection && resourceExtname == .md",
+          "command": "inkwell.rewrite.tighten",
+          "group": "inkwell-rewrite@1"
+        },
+        {
+          "when": "editorHasSelection && resourceExtname == .md",
+          "command": "inkwell.rewrite.expand",
+          "group": "inkwell-rewrite@2"
+        },
+        {
+          "when": "resourceExtname == .md",
+          "command": "inkwell.rewrite.continue",
+          "group": "inkwell-rewrite@3"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "inkwell.refresh",
+          "when": "view == inkwell.manuscript",
+          "group": "navigation"
+        },
+        {
+          "command": "inkwell.refresh",
+          "when": "view == inkwell.codex",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configurationDefaults": {
+      "workbench.startupEditor": "none",
+      "workbench.colorTheme": "Solarized Light",
+      "workbench.preferredLightColorTheme": "Solarized Light",
+      "workbench.iconTheme": null,
+      "workbench.tree.indent": 14,
+      "workbench.editor.showTabs": "single",
+      "workbench.editor.empty.hint": "hidden",
+      "workbench.layoutControl.enabled": false,
+      "workbench.activityBar.location": "hidden",
+      "workbench.statusBar.visible": false,
+      "workbench.sideBar.location": "left",
+      "workbench.editor.titleScrollbarSizing": "default",
+      "workbench.editor.editorActionsLocation": "hidden",
+      "workbench.editor.decorations.badges": false,
+      "workbench.editor.decorations.colors": false,
+      "breadcrumbs.enabled": false,
+      "editor.fontFamily": "Georgia, 'Iowan Old Style', 'Palatino Linotype', serif",
+      "editor.fontSize": 17,
+      "editor.lineHeight": 1.7,
+      "editor.lineNumbers": "off",
+      "editor.minimap.enabled": false,
+      "editor.wordWrap": "on",
+      "editor.wordWrapColumn": 80,
+      "editor.wrappingIndent": "none",
+      "editor.renderLineHighlight": "none",
+      "editor.renderWhitespace": "none",
+      "editor.cursorBlinking": "smooth",
+      "editor.cursorSmoothCaretAnimation": "on",
+      "editor.glyphMargin": false,
+      "editor.folding": false,
+      "editor.scrollbar.verticalScrollbarSize": 8,
+      "editor.padding.top": 24,
+      "editor.padding.bottom": 24,
+      "files.associations": { "*.md": "markdown" },
+      "telemetry.telemetryLevel": "off",
+      "update.mode": "none",
+      "extensions.autoCheckUpdates": false,
+      "git.enabled": true,
+      "git.openRepositoryInParentFolders": "never",
+      "chat.titleBar.signIn.enabled": false,
+      "chat.experimental.offerSetup": false,
+      "outline.problems.enabled": false
+    },
+    "configuration": {
+      "title": "Inkwell",
+      "properties": {
+        "inkwell.anthropic.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Anthropic API key. Stored in VS Code settings — for stronger security move it to VS Code secret storage in a later version."
+        },
+        "inkwell.anthropic.model": {
+          "type": "string",
+          "default": "claude-sonnet-4-6",
+          "enum": [
+            "claude-opus-4-7",
+            "claude-sonnet-4-6",
+            "claude-haiku-4-5-20251001"
+          ],
+          "description": "Claude model to use. Opus 4.7 is highest quality (best for developmental editing); Sonnet 4.6 is a good default; Haiku 4.5 is fastest/cheapest."
+        },
+        "inkwell.anthropic.maxTokens": {
+          "type": "number",
+          "default": 4096,
+          "description": "Max tokens per response."
+        },
+        "inkwell.workspace.manuscriptFolder": {
+          "type": "string",
+          "default": "manuscript",
+          "description": "Folder name for manuscript chapters/scenes."
+        },
+        "inkwell.workspace.codexFolder": {
+          "type": "string",
+          "default": "codex",
+          "description": "Folder name for codex / story bible (characters, places, lore)."
+        },
+        "inkwell.workspace.outlineFolder": {
+          "type": "string",
+          "default": "outline",
+          "description": "Folder name for outlines, beats, synopses."
+        },
+        "inkwell.workspace.notesFolder": {
+          "type": "string",
+          "default": "notes",
+          "description": "Folder name for research notes and miscellanea."
+        },
+        "inkwell.codex.autoInject": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-include codex entries mentioned by name in the selection as AI context."
+        },
+        "inkwell.editorial.voiceNote": {
+          "type": "string",
+          "default": "",
+          "description": "Optional note describing the author's voice/style preferences (e.g. 'Cormac McCarthy minimalism', 'British literary fiction'). Sent with every editorial prompt."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "extensionKind": ["workspace"],
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  }
+}

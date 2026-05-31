@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; connect-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:;">
+	<title>Inkwell</title>
+	<style>
+		/* Boot CSS — applies for the few hundred ms before inkwell.bundle.css
+		 * loads. Intentionally minimal: just enough to avoid a flash of
+		 * unstyled white and to size the root. All real design tokens
+		 * (--paper, --ink, --gold, …) live in inkwell.css and become
+		 * authoritative once the bundle stylesheet links in. We deliberately
+		 * DO NOT set a `color:` here on #inkwell-root because that would
+		 * defeat the theme-aware --ink cascade for everything inside.
+		 */
+		:root {
+			color-scheme: light dark;
+			--inkwell-boot-paper: #FBF8F1;
+			--inkwell-boot-gold: #B89968;
+		}
+
+		@media (prefers-color-scheme: dark) {
+			:root { --inkwell-boot-paper: #1E1E1E; }
+		}
+
+		* { box-sizing: border-box; }
+
+		html, body, #inkwell-root {
+			margin: 0;
+			padding: 0;
+			height: 100%;
+			width: 100%;
+			overflow: hidden;
+			background: var(--inkwell-boot-paper);
+			font-family: "Iowan Old Style", "Palatino", "Constantia", "Cambria", Georgia, serif;
+			font-size: 15px;
+			line-height: 1.45;
+			-webkit-font-smoothing: antialiased;
+			-moz-osx-font-smoothing: grayscale;
+		}
+
+		body { user-select: none; }
+		input, textarea, [contenteditable] { user-select: text; }
+
+		/* No focus outlines except via keyboard nav (a11y still served via :focus-visible) */
+		button:focus, [role="button"]:focus { outline: none; }
+		button:focus-visible, [role="button"]:focus-visible {
+			outline: 2px solid var(--inkwell-boot-gold);
+			outline-offset: 2px;
+		}
+	</style>
+</head>
+<body>
+	<div id="inkwell-root"></div>
+	<link rel="stylesheet" href="./inkwell.bundle.css">
+	<script src="./inkwell.bundle.js"></script>
+</body>
+</html>

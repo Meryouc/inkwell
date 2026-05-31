@@ -1,0 +1,97 @@
+.DS_Store
+.cache
+npm-debug.log
+Thumbs.db
+node_modules/
+.tmp/
+.build/
+.vscode/extensions/**/out/
+extensions/**/dist/
+src/vs/base/browser/ui/codicons/codicon/codicon.ttf
+/out*/
+/extensions/**/out/
+build/node_modules
+build/darwin/.dmgbuild
+coverage/
+test_data/
+test-results/
+test-results.xml
+vscode.lsif
+vscode.db
+/.profile-oss
+/cli/target
+/cli/openssl
+product.overrides.json
+*.snap.actual
+*.tsbuildinfo
+.eslintcache
+.vscode-test
+.chat-simulation-data
+vscode-telemetry-docs/
+test-output.json
+test/componentFixtures/.screenshots/*
+!test/componentFixtures/.screenshots/baseline/
+dist
+.playwright-cli
+.playwright-mcp
+.claude/
+.agents/agents/*.local.md
+.github/agents/*.local.md
+.agents/agents/*.local.agent.md
+.github/agents/*.local.agent.md
+.agents/hooks/*.local.json
+.github/hooks/*.local.json
+.agents/instructions/*.local.instructions.md
+.github/instructions/*.local.instructions.md
+.agents/prompts/*.local.prompt.md
+.github/prompts/*.local.prompt.md
+.agents/skills/.local/
+.github/skills/.local/
+
+# ─── Secrets (never publish) ──────────────────────────────────────────
+# API keys live in the OS keystore (see src/vs/inkwell/.../secretStore.ts),
+# never on disk — these patterns are a defensive backstop.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+**/*.secret
+
+# ─── Internal planning / strategy / test docs (kept private) ──────────
+# Not for the public repo. README.md, LICENSE-INKWELL.md and code ship;
+# these strategy, audit, handoff, and test artefacts do not.
+/INKWELL-*.md
+/INKWELL-*.xlsx
+/tmp/
+
+# ─── Inkwell-specific ignores ─────────────────────────────────────────
+# Launch + diagnostic logs from running the dev build locally
+*.log
+launch-*.log
+test-*.log
+inkwell-launch.log
+compile-stdout.log
+compile-stderr.log
+
+# Windows shortcuts and Office lock files
+*.lnk
+.~lock.*.xlsx#
+.~lock.*.ods#
+
+# Per-run Phase-4 probe artefacts
+tests/inkwell/results/
+tests/inkwell/screenshots/
+tests/inkwell/units/.frontmatter.mjs
+tests/inkwell/fixtures/adversarial/.scratch/
+
+# Throwaway phase-4 fixtures the probe copies into .build/
+.build/phase4-fixture-*/
+.build/phase4-diag-*/
+
+# Per-user launch shortcut + diagnostics
+make-shortcut.ps1.local
+diagnose-native.local.bat

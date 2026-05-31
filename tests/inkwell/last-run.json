@@ -1,0 +1,78 @@
+{
+  "errors": [],
+  "warnings": [],
+  "actions": [
+    {
+      "kind": "action",
+      "msg": "clicked onboarding skip (.tour-skip)"
+    },
+    {
+      "kind": "action",
+      "msg": "bridge exposed"
+    },
+    {
+      "kind": "action",
+      "msg": "inkwell:get-env OK (platform=win32)"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked mode Plan (button.tb-mode:has-text(\"Plan\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked mode Write (button.tb-mode:has-text(\"Write\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked mode Edit (button.tb-mode:has-text(\"Edit\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "command palette opened"
+    },
+    {
+      "kind": "action",
+      "msg": "shortcuts dialog opened"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked Plan again (button.tb-mode:has-text(\"Plan\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked first scene card (.scene)"
+    },
+    {
+      "kind": "action",
+      "msg": "Write editor mounted"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked Edit (button.tb-mode:has-text(\"Edit\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "Review panels rendered"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked mode Plan (button.tb-mode:has-text(\"Plan\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked mode Write (button.tb-mode:has-text(\"Write\"))"
+    },
+    {
+      "kind": "action",
+      "msg": "clicked mode Edit (button.tb-mode:has-text(\"Edit\"))"
+    }
+  ],
+  "info": [
+    {
+      "kind": "info",
+      "msg": "DevTools listening on ws://127.0.0.1:9222/devtools/browser/a875941a-8762-4ccf-bf8c-ff6b31cdb626"
+    }
+  ],
+  "screenshotsDir": "C:\\Users\\MY\\Desktop\\editing\\inkwell-fork\\tests\\inkwell\\screenshots\\2026-05-27-11-05",
+  "ranAt": "2026-05-27T11:05:30.137Z"
+}

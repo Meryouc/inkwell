@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "kind": "ok",
+      "msg": "Inkwell renderer attached"
+    },
+    {
+      "kind": "ok",
+      "msg": "clicked Characters + button"
+    },
+    {
+      "kind": "ok",
+      "msg": "prompt dialog opened"
+    },
+    {
+      "kind": "ok",
+      "msg": "dialog closed after Apply"
+    },
+    {
+      "kind": "ok",
+      "msg": "Characters count after add = 13"
+    },
+    {
+      "kind": "ok",
+      "msg": "+ New act opened dialog"
+    },
+    {
+      "kind": "ok",
+      "msg": "+ New scene opened dialog"
+    },
+    {
+      "kind": "ok",
+      "msg": "Settings dialog opened"
+    },
+    {
+      "kind": "ok",
+      "msg": "Drafts footer button switched to Plan → Drafts"
+    },
+    {
+      "kind": "ok",
+      "msg": "Drafts: + New draft opened the prompt dialog"
+    },
+    {
+      "kind": "ok",
+      "msg": "Monaco editor mounted in Write mode"
+    }
+  ],
+  "ranAt": "2026-05-24T19:47:34.540Z"
+}

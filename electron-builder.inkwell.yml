@@ -1,0 +1,79 @@
+# electron-builder configuration for Inkwell.
+#
+# This is a SEPARATE config from vscode's build. Use:
+#
+#   npx electron-builder --config electron-builder.inkwell.yml
+#
+# The actual Inkwell.exe / Inkwell.app is built by vscode's gulp tasks; this
+# config wraps the gulp output into a signed, distributable installer.
+
+appId: app.inkwell.desktop
+productName: Inkwell
+copyright: Copyright © 2024-2026 Inkwell contributors
+artifactName: ${productName}-${version}-${os}-${arch}.${ext}
+
+directories:
+  output: dist-installers
+  buildResources: resources/inkwell
+
+# We package whatever the gulp build dumped in .build/
+files:
+  - .build/**
+
+# Per-platform installers
+win:
+  target:
+    - target: nsis
+      arch: [x64, arm64]
+  icon: resources/inkwell/inkwell.ico
+  publisherName: Inkwell contributors
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  installerSidebar: resources/inkwell/installer-sidebar.bmp
+  uninstallerSidebar: resources/inkwell/installer-sidebar.bmp
+  shortcutName: Inkwell
+  installerHeaderIcon: resources/inkwell/inkwell.ico
+
+mac:
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+    - target: zip
+      arch: [x64, arm64]
+  icon: resources/inkwell/inkwell.icns
+  category: public.app-category.productivity
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: resources/inkwell/entitlements.mac.plist
+
+dmg:
+  background: resources/inkwell/dmg-background.png
+  iconSize: 96
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications
+
+linux:
+  target:
+    - AppImage
+    - deb
+    - rpm
+  category: Office
+  icon: resources/inkwell/
+
+# Publish to GitHub Releases. Disabled in CI unless GITHUB_TOKEN is set.
+publish:
+  - provider: github
+    owner: inkwell-app
+    repo: inkwell
+    releaseType: draft
+
+# Auto-update channel
+generateUpdatesFilesForAllChannels: true
